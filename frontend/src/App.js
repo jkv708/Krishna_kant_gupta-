@@ -48,8 +48,6 @@ function App() {
             <Route path="/awards" element={<AwardsPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/contact" element={<ContactPage />} />
-            <Route path="/blog" element={<BlogPage />} />
-            <Route path="/blog/:slug" element={<BlogPostPage />} />
             <Route path="/calculator" element={<CalculatorPage />} />
             <Route path="/admin" element={<AdminPage />} />
           </Routes>

@@ -261,7 +261,7 @@ async def get_leads(
     if plan:
         query["interested_plan"] = plan
     leads = await db.leads.find(query, {"_id": 0}).sort("created_at", -1).to_list(500)
-    return [serialize_doc(l) for l in leads]
+    return [serialize_doc(lead) for lead in leads]
 
 @api_router.put("/leads/{lead_id}", response_model=Lead)
 async def update_lead(lead_id: str, lead_update: LeadUpdate, admin: str = Depends(verify_admin)):

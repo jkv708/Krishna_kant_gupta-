@@ -37,7 +37,7 @@ const Footer = () => {
                 { name: "LIC Plans", path: "/plans" },
                 { name: "Awards", path: "/awards" },
                 { name: "About Me", path: "/about" },
-                { name: "Blog", path: "/blog" },
+                { name: "Calculator", path: "/calculator" },
                 { name: "Contact", path: "/contact" },
               ].map((link) => (
                 <li key={link.path}>

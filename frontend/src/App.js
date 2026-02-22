@@ -11,8 +11,6 @@ import PlanDetailPage from "@/pages/PlanDetailPage";
 import AwardsPage from "@/pages/AwardsPage";
 import AboutPage from "@/pages/AboutPage";
 import ContactPage from "@/pages/ContactPage";
-import BlogPage from "@/pages/BlogPage";
-import BlogPostPage from "@/pages/BlogPostPage";
 import CalculatorPage from "@/pages/CalculatorPage";
 import AdminPage from "@/pages/AdminPage";
 
